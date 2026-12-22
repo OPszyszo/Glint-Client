@@ -1,0 +1,18 @@
+[
+  {
+    "author": "Alex",
+    "cpu": "Intel i5-12400F",
+    "launcher_before": "Vanilla",
+    "fps_before": 65,
+    "fps_after": 1200,
+    "text": "Switched from Vanilla and my FPS went from 65 to over 1000. Glint just works."
+  },
+  {
+    "author": "Mika",
+    "cpu": "Ryzen 7 5800X",
+    "launcher_before": "Lunar",
+    "fps_before": 900,
+    "fps_after": 1800,
+    "text": "Lunar was good, but Glint's tuning pushed it even further. No cap, smooth as butter."
+  }
+]
