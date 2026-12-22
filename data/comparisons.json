@@ -1,0 +1,30 @@
+[
+  {
+    "launcher": "Glint",
+    "fps": 2000,
+    "cpu": "Ryzen 5 5600X",
+    "gpu": "RTX 3060",
+    "notes": "No FPS cap, tuned G1, Sodium + Lithium"
+  },
+  {
+    "launcher": "Vanilla Launcher",
+    "fps": 78,
+    "cpu": "Ryzen 5 5600X",
+    "gpu": "RTX 3060",
+    "notes": "Default settings"
+  },
+  {
+    "launcher": "Lunar Client",
+    "fps": 950,
+    "cpu": "Ryzen 5 5600X",
+    "gpu": "RTX 3060",
+    "notes": "Optimized mods"
+  },
+  {
+    "launcher": "Badlion Client",
+    "fps": 720,
+    "cpu": "Ryzen 5 5600X",
+    "gpu": "RTX 3060",
+    "notes": "Optimized mods"
+  }
+]
